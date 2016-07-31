@@ -17,7 +17,7 @@
 * Workspace schema
 * Project schema
 
-# Extending MicroBuild
+# Extending
 * Plugin overview
 * Available plugins
 * Code overview
