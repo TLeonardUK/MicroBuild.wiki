@@ -5,7 +5,7 @@ Welcome to the MicroBuild documentation!
 * Obtaining MicroBuild
 * Using MicroBuild
 
-# Creating Configuration Files
+# Configuration Files
 * Configuration file overview
 * Workspaces and projects
 * Supported platforms
@@ -14,7 +14,7 @@ Welcome to the MicroBuild documentation!
 * Wildcards
 * Token Replacement
 
-# Configuration File Reference
+# Schema Reference
 * Common schema
 * Workspace schema
 * Project schema
