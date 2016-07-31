@@ -22,4 +22,4 @@
 * [[Available plugins]]
 * [[Code overview]]
 * [[Coding standards]]
-* [[Contributing changes upstream]]
+* [[Contributing upstream]]
