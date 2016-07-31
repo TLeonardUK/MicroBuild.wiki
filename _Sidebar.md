@@ -7,10 +7,10 @@
 * [[Configuration file overview]]
 * [[Workspaces and projects]]
 * [[Supported platforms]]
-* [[Solution Files]]
-* [[Virtual Paths]]
-* [[Wildcards]]
-* [[Token Replacement]]
+* [[Solution files]]
+* [[Virtual paths]]
+* [[Wildcards paths]]
+* [[Token replacement]]
 
 # Schema Reference
 * [[Common schema]]
