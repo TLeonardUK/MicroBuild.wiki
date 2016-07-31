@@ -1,21 +1,27 @@
 Welcome to the MicroBuild documentation!
 
 # Overview
-* A
-* B
-* C
+* What is MicroBuild?
+* Obtaining MicroBuild
+* Using MicroBuild
 
 # Creating Configuration Files
-* A
-* B
-* C
+* Configuration file overview
+* Workspaces and projects
+* Supported platforms
+* Solution Files
+* Virtual Paths
+* Wildcards
+* Token Replacement
 
-# MicroBuild Reference
-* A
-* B
-* C
+# Configuration File Reference
+* Common schema
+* Workspace schema
+* Project schema
 
-# Contributing
-* A
-* B
-* C
+# Extending MicroBuild
+* Plugin overview
+* Available plugins
+* Code overview
+* Coding standards
+* Contributing changes to master
