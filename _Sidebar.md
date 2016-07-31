@@ -1,5 +1,3 @@
-Welcome to the MicroBuild documentation!
-
 # Overview
 * What is MicroBuild?
 * Obtaining MicroBuild
