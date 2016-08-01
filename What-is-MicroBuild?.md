@@ -5,18 +5,20 @@ In this manner, MicroBuild is an alternative to other project file generation to
 
 The main reason for the creation of MicroBuild was to produce a tool that was faster, simpler and quicker to use than the alternatives, while keeping a lot of the development paradigms that Visual Studio uses (as most of the projects its used by use VS as the primary development IDE). Its closest alternative is premake, which it derives a lot of its basic design from.
 
-# Supported Platforms
-The following are the platforms, languages and ide's that are currently supported, and the ones that we aim to support in the future.
+MicroBuild builds are available in 32 bit and 64 bit flavors for Windows, MacOS and Linux.
 
-| Host Platform          | Target IDE             | Languages     | Platforms                    | Status          |
-| ---------------------- | ---------------------- | ------------- | ---------------------------- | --------------- |
-| Windows                | Visual Studio 2015     | C++, C        | x86, x64                     | Working         |
-| Windows                | Visual Studio 2015     | C++/CX, C#    | x86, x64, ARM, AnyCPU, WinRT | Working         |
-| Windows                | Visual Studio 2015     | C++, C        | PS4, XboxOne, WiiU, 3DS      | In Progress     |
-| Windows                | Visual Studio 2015     | C++, C, C#    | Android, iOS                 | In Progress     |
-| Linux                  | Make                   | C++, C, C#    | x86, x64                     | Working         |
-| Linux                  | Make                   | C++, C, C#    | Android, iOS                 | In Progress     |
-| MacOS                  | XCode                  | C++, C, C#    | x86, x64                     | In Progress     |
-| MacOS                  | XCode                  | C++, C, C#    | Android, iOS                 | In Progress     |
+# Supported Platforms
+The following are the platforms, languages and IDE's that are currently supported, and the ones that we aim to support in the future. Project files can be generated on any supported host platforms, but may or may not be capable of being built on them.
+
+| Target IDE             | Languages     | Platforms                    | Status          |
+| ---------------------- | ------------- | ---------------------------- | --------------- |
+| Visual Studio 2015     | C++, C        | x86, x64                     | Working         |
+| Visual Studio 2015     | C++/CX, C#    | x86, x64, ARM, AnyCPU, WinRT | Working         |
+| Visual Studio 2015     | C++, C        | PS4, XboxOne, WiiU, 3DS      | In Progress     |
+| Visual Studio 2015     | C++, C, C#    | Android, iOS                 | In Progress     |
+| Make                   | C++, C, C#    | x86, x64                     | Working         |
+| Make                   | C++, C, C#    | Android, iOS                 | In Progress     |
+| XCode                  | C++, C, C#    | x86, x64                     | In Progress     |
+| XCode                  | C++, C, C#    | Android, iOS                 | In Progress     |
 
 
