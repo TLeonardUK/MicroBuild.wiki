@@ -9,7 +9,7 @@ The main reason for the creation of MicroBuild was to produce a tool that was fa
 The following are the platforms, languages and ide's that are currently supported, and the ones that we aim to support in the future.
 
 | Host Platform          | Target IDE             | Languages     | Platforms                    | Status          |
-| ---------------------- |:----------------------:|:-------------:|:----------------------------:| ---------------:|
+| ---------------------- | ---------------------- | ------------- | ---------------------------- | --------------- |
 | Windows                | Visual Studio 2015     | C++, C        | x86, x64                     | Working         |
 | Windows                | Visual Studio 2015     | C++/CX, C#    | x86, x64, ARM, AnyCPU, WinRT | Working         |
 | Windows                | Visual Studio 2015     | C++, C        | PS4, XboxOne, WiiU, 3DS      | In Progress     |
