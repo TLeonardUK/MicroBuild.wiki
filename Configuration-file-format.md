@@ -72,7 +72,7 @@ if (Target.Configuration==Debug)
 
 This means that the Define key is only ever created in the Debug configuration of the generated project/workspace files.
 
-You can reference any other values defined in the configuration file in these expressions using the syntax "GroupName.KeyName", if the key is an array it will evaluate the expression based on the first key. This means things like this are entirely valid:
+You can reference any other values defined in the configuration file in these expressions using the syntax "GroupName.KeyName" (if you leave off GroupName. the current group will be searched for the key), if the key is an array it will evaluate the expression based on the first key. This means things like this are entirely valid:
 
 ```ini
 [MySettings]
@@ -132,6 +132,8 @@ It is also possible to insert the value of other keys into the value of a key yo
 $(GroupName.KeyName)
 ```
 
+You can leave off GroupName if you wish, in this case the current group will be searched for the key.
+
 This allows you to do things like this:
 
 ```ini
@@ -140,3 +142,6 @@ Name=MicroBuild
 Location=$(Workspace.Directory)/../ProjectFiles/$(Name)
 OutputName=$(Name)_$(Host.Platform)_$(Target.Platform)_$(Target.Configuration)
 ```
+
+## Paths
+Its important to note that any path values defined in MicroBuild files are expected to ALWAYS be absolute paths, relative paths are never used, this reduces ambiguation errors. To allow referencing relative files, there are various paths keys that are pre-defined with the project/workspace directories that you an insert into your own path values using token replacement.
