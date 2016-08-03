@@ -5,9 +5,9 @@
 
 # Configuration Files
 * [[Configuration file overview]]
-* [[Common Schema]]
-* [[Project Schema]]
-* [[Workspace Schema]]
+* [[Common schema]]
+* [[Project schema]]
+* [[Workspace schema]]
 * [[Virtual paths]]
 * [[Wildcards paths]]
 * [[Token replacement]]
