@@ -15,7 +15,6 @@
 
 # Extending
 * [[Plugin overview]]
-* [[Available plugins]]
 * [[Code overview]]
 * [[Coding standards]]
 * [[Contributing upstream]]
