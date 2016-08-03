@@ -5,16 +5,12 @@
 
 # Configuration Files
 * [[Configuration file overview]]
-* [[Workspaces and projects]]
-* [[Solution files]]
+* [[Common Schema]]
+* [[Project Schema]]
+* [[Workspace Schema]]
 * [[Virtual paths]]
 * [[Wildcards paths]]
 * [[Token replacement]]
-
-# Schema Reference
-* [[Common schema]]
-* [[Workspace schema]]
-* [[Project schema]]
 
 # Extending
 * [[Plugin overview]]
