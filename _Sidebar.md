@@ -11,6 +11,7 @@
 * [[Virtual paths]]
 * [[Wildcards paths]]
 * [[Token replacement]]
+* [[Example files]]
 
 # Extending
 * [[Plugin overview]]
