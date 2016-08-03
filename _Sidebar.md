@@ -5,6 +5,7 @@
 
 # Configuration Files
 * [[Configuration file overview]]
+* [[Configuration file format]]
 * [[Common schema]]
 * [[Project schema]]
 * [[Workspace schema]]
