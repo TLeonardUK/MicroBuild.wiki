@@ -53,7 +53,11 @@ Platform=ARM
 ```
 
 ## File Includes
-TODO
+You can include other files into the file using the include command, this is primarily useful if you want to extract and keep separate any duplicate or generic code you commonly use.
+
+```ini
+include("OtherFile.ini")
+```
 
 ## Conditional Defines
 TODO
