@@ -72,7 +72,17 @@ if (Target.Configuration==Debug)
 
 This means that the Define key is only ever created in the Debug configuration of the generated project/workspace files.
 
-You can reference any other values defined in the configuration file in these expressions using the syntax "GroupName.KeyName" (if you leave off GroupName. the current group will be searched for the key), if the key is an array it will evaluate the expression based on the first key. This means things like this are entirely valid:
+You can reference any other values defined in the configuration file in these expressions using the syntax:
+
+```ini
+GroupName.KeyName
+```
+
+You can leave off GroupName if you wish, in this case the current group will be searched for the key.
+
+If the key is an array it will evaluate the expression based on the first value. 
+
+This all means things like this are entirely valid:
 
 ```ini
 [MySettings]
@@ -133,6 +143,8 @@ $(GroupName.KeyName)
 ```
 
 You can leave off GroupName if you wish, in this case the current group will be searched for the key.
+
+If the key is an array the value used in the replacement will be the first value in the array.
 
 This allows you to do things like this:
 
