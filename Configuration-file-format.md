@@ -133,7 +133,7 @@ if (!(Target.Configuration==Debug || Target.Configuration==Release) && Target.Pl
 }
 ```
 
-There are various pre-defined keys that you can use to test against the current configuration/platform/etc, these are defined in the [[Common schema]].
+There are various pre-defined keys that you can use to test against the current configuration/platform/etc, these are defined in the various schemas (check [[Configuration file overview]] for details).
 
 ## Token Replacement
 It is also possible to insert the value of other keys into the value of a key you are defining. This is known as token replacement. This is done using the following syntax:
