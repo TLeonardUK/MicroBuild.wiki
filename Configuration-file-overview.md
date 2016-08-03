@@ -4,6 +4,9 @@ When setting up a workspace to be generated in MicroBuild you always have a sing
 ## File Format
 The configuration files are defined using a simple INI-style format, this is documented here: [[Configuration file format]]. Please read it before attempting to create configuration files, its essential knowledge!
 
+## Inheritance
+TODO
+
 ## Project Schema
 TODO
 
