@@ -2,7 +2,7 @@
 When setting up a workspace to be generated in MicroBuild you always have a single workspace configuration file, and one or more project configuration files for each project contained in the workspace.
 
 ## File Format
-TODO
+The configuration files are defined using a simple INI-style format, this is documented here: [[Configuration file format]]. Please read it before attempting to create configuration files, its essential knowledge!
 
 ## Project Schema
 TODO
