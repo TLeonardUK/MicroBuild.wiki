@@ -60,7 +60,52 @@ include("OtherFile.ini")
 ```
 
 ## Conditional Defines
-TODO
+The biggest difference from normal INI files is that the format supports conditional key-value pairs, ones that are only defined if certain expressions evaluate to true. This can be used to do things like turn optimization on/off in different configurations, link debug libraries in debug builds, etc.
+
+The syntax used is similar to C if statements:
+
+```ini
+[Defines]
+if (Target.Configuration==Debug)
+{
+	Define=MB_DEBUG_BUILD
+}
+```
+
+This means that the Define key is only ever created in the Debug configuration of the generated project/workspace files.
+
+You can reference any other values defined in the configuration file in these expressions using the syntax "GroupName.KeyName", if the key is an array it will evaluate the expression based on the first key. This means things like this are entirely valid:
+
+```ini
+[MySettings]
+bShouldDefineDebug=true
+
+[Defines]
+if (MySettings.bShouldDefineDebug==true)
+{
+	Define=MB_DEBUG_BUILD
+}
+```
+
+Like C the expressions also support else and else-if statements:
+
+```ini
+[Defines]
+if (Target.Configuration==Debug)
+{
+	Define=MB_DEBUG_BUILD
+}
+else if (Target.Configuration==Release)
+{
+	Define=MB_RELEASE_BUILD
+}
+else if (Target.Configuration==Shipping)
+{
+	Define=MB_SHIPPING_BUILD
+}
+```
+
+There are various pre-defined keys that you can use to test against the current configuration/platform/etc, these are defined in the [[Common schema]].
 
 ## Token Replacement
 TODO
