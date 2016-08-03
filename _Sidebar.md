@@ -6,7 +6,6 @@
 # Configuration Files
 * [[Configuration file overview]]
 * [[Workspaces and projects]]
-* [[Supported platforms]]
 * [[Solution files]]
 * [[Virtual paths]]
 * [[Wildcards paths]]
