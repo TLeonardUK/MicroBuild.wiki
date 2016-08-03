@@ -103,13 +103,40 @@ else if (Target.Configuration==Shipping)
 }
 ```
 
+The expressions used as the condition support the following operators. All expressions must resolve to a boolean value.
+
+| Precedence    | Operators          |
+| ------------- | ------------------ | 
+| 0             | && ||              |
+| 1             | < <= > >= == !=    |
+| 2             | !                  |
+| 3             | ()                 |
+| 4             | Literals           |
+
+This means you can easily do complex expressions such as:
+
+```ini
+[Defines]
+if (!(Target.Configuration==Debug || Target.Configuration==Release) && Target.Platform != (PS4))
+{
+	Define=MB_DEBUG_BUILD
+}
+```
+
 There are various pre-defined keys that you can use to test against the current configuration/platform/etc, these are defined in the [[Common schema]].
 
 ## Token Replacement
-TODO
+It is also possible to insert the value of other keys into the value of a key you are defining. This is known as token replacement. This is done using the following syntax:
 
-## Project Schema
-TODO
+```ini
+$(GroupName.KeyName)
+```
 
-## Workspace Schema
-TODO
+This allows you to do things like this:
+
+```ini
+[Project]
+Name=MicroBuild
+Location=$(Workspace.Directory)/../ProjectFiles/$(Name)
+OutputName=$(Name)_$(Host.Platform)_$(Target.Platform)_$(Target.Configuration)
+```
