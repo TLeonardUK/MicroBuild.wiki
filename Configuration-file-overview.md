@@ -16,6 +16,7 @@ That common schema is explained here: [[Common Schema]].
 Project and workspace files also contain their own schemas that contain keys specific to what they need, they are explained here:
 
 [[Project Schema]]
+
 [[Workspace Schema]]
 
 
