@@ -156,4 +156,4 @@ OutputName=$(Name)_$(Host.Platform)_$(Target.Platform)_$(Target.Configuration)
 ```
 
 ## Paths
-Its important to note that any path values defined in MicroBuild files are expected to ALWAYS be absolute paths, relative paths are never used, this reduces ambiguation errors. To allow referencing relative files, there are various paths keys that are pre-defined with the project/workspace directories that you an insert into your own path values using token replacement.
+Its important to note that any path values defined in MicroBuild files are expected to ALWAYS be absolute paths, relative paths are never used, this reduces ambiguation errors. To allow referencing relative files, there are various paths keys that are pre-defined with the project/workspace directories that you can prefix your own relative paths with using token replacement.
