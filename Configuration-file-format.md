@@ -32,7 +32,7 @@ Key3=Value3
 Key4=Value4
 ```
 
-Comments can be inserted using the ; character. Everything on the line following the character is considered a comment. Be aware that you cannot follow a key-value pair with an inline character (otherwise values with ;'s in them would not function).
+Comments can be inserted using the ; character. Everything on the line following the character is considered a comment. Be aware that you cannot follow a key-value pair with an inline comment (otherwise values with ;'s in them would not function).
 
 ```ini
 ; This is a comment.
