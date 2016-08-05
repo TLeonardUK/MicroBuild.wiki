@@ -4,9 +4,9 @@ This page defines all the values that MicroBuild accesses that are shared betwee
 ## MicroBuild 
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 RequiredVersion
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 float
 </td></tr>
@@ -21,9 +21,9 @@ Can be set to a specific MicroBuild version (run microbuild with the version com
 ## Host 
 
 <table style="width:100%;">
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Platform
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 EHostPlatform
 </td></tr>
@@ -42,9 +42,9 @@ Automatically defined to the name of the platform of the host.<br/><br/>
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 ExeExtension
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -57,9 +57,9 @@ Automatically defined to the default executable extension of the host.
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 StaticLibExtension
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -72,9 +72,9 @@ Automatically defined to the default static library extension of the host.
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 DynamicLibExtension
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -87,9 +87,9 @@ Automatically defined to the default dynamic library extension of the host.
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Architecture
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 EHostArchitecture
 </td></tr>
@@ -109,9 +109,9 @@ Automatically defined to the architecture of the host.<br/><br/>
 ## Target 
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Configuration
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -124,9 +124,9 @@ Automatically defined to the configuration of project file currently being gener
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Platform
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 EPlatform
 </td></tr>
@@ -147,9 +147,9 @@ Automatically defined to the platform of project file currently being generated.
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 IDE
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -168,9 +168,9 @@ Automatically defined to the ide the project file are currently being generated 
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Timestamp
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 String
 </td></tr>
@@ -183,9 +183,9 @@ Automatically defined to the current timestamp in DDMMYYYY.
 </table>
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 PackageDirectory
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 Path
 </td></tr>
@@ -200,9 +200,9 @@ Automatically defined to the directory the package is being built in.
 ## Package 
 
 <table>
-<tr><td colspan="2"><b>
+<tr><td colspan="2"><i>
 Command
-</b></td></tr>
+</i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of String
 </td></tr>
@@ -210,7 +210,7 @@ Array of String
 -
 </td></tr>
 <tr><td><b>Description</b></td><td>
-Defines an individual command to run while packaging. When packaging all project commands are ran first, then the workspace commands ran after.<br/></br>
+Defines an individual command to run while packaging. When packaging all project commands are ran first, then the workspace commands ran after.<br/><br/>
 <table>
 <tr><td><b>Available Commands:</b></td></tr>
 <tr><td>copy Source Destination</td></tr>
