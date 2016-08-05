@@ -11,7 +11,10 @@ Name
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
+</td></tr>
+<tr><td><b>Required</b></td><td>
+True
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Name of workspace, used for output file and workspace descriptions.
@@ -26,7 +29,10 @@ Location
 Path
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
+</td></tr>
+<tr><td><b>Required</b></td><td>
+True
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Output folder that workspace files are generated in.
@@ -41,7 +47,7 @@ StartProject
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 The name of the project that should be built on startup.
@@ -89,7 +95,10 @@ Configuration
 Array of String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
+</td></tr>
+<tr><td><b>Required</b></td><td>
+True
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Configurations that should be generated for this workspace.
@@ -107,7 +116,10 @@ Platform
 Array of EPlatform
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
+</td></tr>
+<tr><td><b>Required</b></td><td>
+True
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Platforms that should be generated for this workspace.
@@ -125,7 +137,10 @@ Project
 Array of Path
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
+</td></tr>
+<tr><td><b>Required</b></td><td>
+True
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Location of projects to include in workspace. Can contain wildcards (*) and recursive wildcards (**).
@@ -143,7 +158,7 @@ File
 Array of Path
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Location of files to include in workspace. Can contain wildcards (*) and recursive wildcards (**).
