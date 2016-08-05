@@ -396,7 +396,7 @@ PrecompiledHeader
 Path
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Path to file to use as a precompiled header for the project.
@@ -411,7 +411,7 @@ PrecompiledSource
 Path
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Source file that accompanies the precompiled header file.
@@ -441,7 +441,7 @@ LinkerArguments
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Arguments passed to the linker without transformation.
@@ -456,7 +456,7 @@ CompilerArguments
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+Unset
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Arguments passed to the compiler without transformation.
@@ -473,9 +473,6 @@ Define
 <tr><td><b>Type</b></td><td>
 Array of String
 </td></tr>
-<tr><td><b>Default</b></td><td>
-
-</td></tr>
 <tr><td><b>Description</b></td><td>
 Preprocessor defines to pass into the compiler.
 </td></tr>
@@ -490,9 +487,6 @@ DisabledWarning
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of String
-</td></tr>
-<tr><td><b>Default</b></td><td>
-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Disables the specific warning code while compiling.
@@ -509,9 +503,6 @@ IncludeDirectory
 <tr><td><b>Type</b></td><td>
 Array of Path
 </td></tr>
-<tr><td><b>Default</b></td><td>
-
-</td></tr>
 <tr><td><b>Description</b></td><td>
 Defines a directory to look into for include files.
 </td></tr>
@@ -523,9 +514,6 @@ LibraryDirectory
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of Path
-</td></tr>
-<tr><td><b>Default</b></td><td>
-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines a directory to look into for library files.
@@ -541,9 +529,6 @@ ForcedInclude
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of Path
-</td></tr>
-<tr><td><b>Default</b></td><td>
-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines a file to force the compiler to include at the start of all files.
