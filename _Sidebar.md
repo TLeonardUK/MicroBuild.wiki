@@ -9,7 +9,9 @@
 * [[Common schema]]
 * [[Project schema]]
 * [[Workspace schema]]
-* [[Example files]]
+* Example files:
+ * [[Workspace file]]
+ * [[Project file]]
 
 # Extending
 * [[Plugin overview]]
