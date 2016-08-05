@@ -207,7 +207,7 @@ Command
 Array of String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-
+-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines an individual command to run while packaging. When packaging all project commands are ran first, then the workspace commands ran after.<br/></br>
