@@ -20,7 +20,7 @@ Can be set to a specific MicroBuild version (run microbuild with the version com
 
 ## Host 
 
-<table width="100%">
+<table style="width:100%;">
 <tr><td colspan="2"><b>
 Platform
 </b></td></tr>
