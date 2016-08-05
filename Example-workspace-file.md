@@ -9,7 +9,7 @@ RequiredVersion=0.1
 
 [Workspace]
 ; This is the name of this workspace, which will affect the output file names of
-; the workspace.
+; generated files.
 Name=MyWorkspaceName
 
 ; This is the location where project files for this workspace will be generated in.
