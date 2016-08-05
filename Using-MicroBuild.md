@@ -61,6 +61,8 @@ Cleans up all intermediate files previously generated using the given workspace 
 
 Packages the project for release based on the packaging commands provided in the configuration file. Before packaging the project this command will also build it.
 
+Packaging is done by running each package command in each project file followed by each package command in the workspace file. Information on the package command is available on the [[Common Schema]] page.
+
 ## Help
 `microbuild help`
 
