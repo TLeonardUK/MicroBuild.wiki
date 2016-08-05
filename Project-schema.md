@@ -177,7 +177,7 @@ LanguageVersion
 ELanguageVersion
 </td></tr>
 <tr><td><b>Default</b></td><td>
-ELanguageVersion::Default
+Default
 </td></tr>
 <tr><td><b>Description</b></td><td>
 What language/standard version to compile against.
@@ -192,7 +192,7 @@ Subsystem
 EPlatformSubSystem
 </td></tr>
 <tr><td><b>Default</b></td><td>
-EPlatformSubSystem::Native
+Native
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Determines what platform subsystem should be compiled against (winrt/native/etc).
@@ -207,7 +207,7 @@ RootNamespace
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-String("$(Project.Name)")
+Project.Name
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Root namespace for the project, primarily used in .net projects.
@@ -345,7 +345,7 @@ OptimizationLevel
 EOptimizationLevel
 </td></tr>
 <tr><td><b>Default</b></td><td>
-EOptimizationLevel::Full
+Full
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines how heavily the project should be optimization, and what kind of optimizations should be performed.
@@ -360,7 +360,7 @@ CharacterSet
 ECharacterSet
 </td></tr>
 <tr><td><b>Default</b></td><td>
-ECharacterSet::Default
+Default
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines when character set to use for string literals / standard library.
@@ -375,7 +375,7 @@ PlatformToolset
 EPlatformToolset
 </td></tr>
 <tr><td><b>Default</b></td><td>
-EPlatformToolset::Default
+Default
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Which platform toolset to use for compilation, valid values depend on the target ide project files are being generated for.
@@ -420,7 +420,7 @@ WarningLevel
 EWarningLevel
 </td></tr>
 <tr><td><b>Default</b></td><td>
-EWarningLevel::Default
+Default
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Determines what level of verbosity warnings should be emitted during build.
@@ -693,7 +693,7 @@ Locale
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-String("en-US")
+en-US
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Determines the default locale of the project (used for app packaging).
@@ -708,7 +708,7 @@ PlatformVersion
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-String("10.0.10586.0")
+10.0.10586.0
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Version of the platform to compile for. Mainly used for WinRT.
@@ -723,7 +723,7 @@ PlatformMinimumVersion
 String
 </td></tr>
 <tr><td><b>Default</b></td><td>
-String("10.0.10240.0")
+10.0.10240.0
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Minimum version of the platform this project should compile for. Mainly used for WinRT.
