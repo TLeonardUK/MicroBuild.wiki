@@ -9,8 +9,6 @@
 * [[Common schema]]
 * [[Project schema]]
 * [[Workspace schema]]
-* [[Virtual paths]]
-* [[Wildcards paths]]
 * [[Example files]]
 
 # Extending
