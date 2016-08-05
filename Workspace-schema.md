@@ -110,7 +110,15 @@ Array of EPlatform
 True
 </td></tr>
 <tr><td><b>Description</b></td><td>
-Platforms that should be generated for this workspace.
+Platforms that should be generated for this workspace.<br/><br/>
+<table>
+<tr><td><b>Valid Options</b></td></tr>
+<tr><td>x86</td></tr>
+<tr><td>x64</td></tr>
+<tr><td>ARM</td></tr>
+<tr><td>ARM64</td></tr>
+<tr><td>AnyCPU</td></tr>
+</table>
 </td></tr>
 </table>
 
