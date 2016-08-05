@@ -61,9 +61,6 @@ Directory
 <tr><td><b>Type</b></td><td>
 Path
 </td></tr>
-<tr><td><b>Default</b></td><td>
-
-</td></tr>
 <tr><td><b>Description</b></td><td>
 Automatically defined to the directory the workspace file is contained in.
 </td></tr>
@@ -75,9 +72,6 @@ File
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Path
-</td></tr>
-<tr><td><b>Default</b></td><td>
-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Automatically defined to the path to the workspace file.
@@ -93,9 +87,6 @@ Configuration
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of String
-</td></tr>
-<tr><td><b>Default</b></td><td>
-Unset
 </td></tr>
 <tr><td><b>Required</b></td><td>
 True
@@ -115,9 +106,6 @@ Platform
 <tr><td><b>Type</b></td><td>
 Array of EPlatform
 </td></tr>
-<tr><td><b>Default</b></td><td>
-Unset
-</td></tr>
 <tr><td><b>Required</b></td><td>
 True
 </td></tr>
@@ -135,9 +123,6 @@ Project
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of Path
-</td></tr>
-<tr><td><b>Default</b></td><td>
-Unset
 </td></tr>
 <tr><td><b>Required</b></td><td>
 True
@@ -157,9 +142,6 @@ File
 <tr><td><b>Type</b></td><td>
 Array of Path
 </td></tr>
-<tr><td><b>Default</b></td><td>
-Unset
-</td></tr>
 <tr><td><b>Description</b></td><td>
 Location of files to include in workspace. Can contain wildcards (*) and recursive wildcards (**).
 </td></tr>
@@ -174,9 +156,6 @@ Location of files to include in workspace. Can contain wildcards (*) and recursi
 </i></td></tr>
 <tr><td><b>Type</b></td><td>
 Array of Key-Value Pairs
-</td></tr>
-<tr><td><b>Default</b></td><td>
-
 </td></tr>
 <tr><td><b>Description</b></td><td>
 Defines a key-value pair, with the value being a path pattern to match workspace files against, and the key being a virtual path that the file will be placed under in the output workspace file. In the virtual path * will be expanded to the matched workspace path, explicitly provided path segments in the path pattern will be exluded from the expansion.
