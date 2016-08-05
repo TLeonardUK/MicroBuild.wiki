@@ -3,7 +3,7 @@ This page defines all the values that MicroBuild accesses that are shared betwee
 
 ## MicroBuild 
 
-<table width="100%">
+<table>
 <tr><td colspan="2"><b>
 RequiredVersion
 </b></td></tr>
@@ -20,7 +20,7 @@ Can be set to a specific MicroBuild version (run microbuild with the version com
 
 ## Host 
 
-<table>
+<table width="100%">
 <tr><td colspan="2"><b>
 Platform
 </b></td></tr>
