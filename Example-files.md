@@ -5,7 +5,7 @@ This page contains a selection of different examples for various workspace and p
 * [[Example workspace file]]
 
 ## Native projects
-* [[C++ Example project file]]
+* [[Cpp Example project file]]
 * [[C# Example project file]]
 
 ## WinRT projects
