@@ -92,7 +92,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 ```
 
 # Global State
-* Global state should never be used without a very good reason. This includes static variables.
+* Global state should never be used without a very good reason. This includes static variables nested in other classes.
 
 # Classes As Namespaces
 * Do not create classes that contain static functionality only. Use a namespace for this.
@@ -257,6 +257,30 @@ void MyFunction(
     int Var3
 );   
 ```
+
+* If functions are floating, they should be contained in their own namespace.
+
+NO:
+```cpp
+namespace MicroBuild {
+
+std::string Trim(const std::string& Var);
+   
+};
+```
+
+
+YES:
+```cpp
+namespace MicroBuild {
+namespace Strings {
+
+std::string Trim(const std::string& Var);
+   
+};
+};
+```
+
 
 * Prefer function overloads rather than default values where possible.
 * If passing types that are copy-constructor heavy, consider passing them as a const reference instead.
