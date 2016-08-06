@@ -40,4 +40,15 @@ The code is reasonable logically laid out and should be fairly straight forward 
 - **Tests**
   - This folder contains various workspace and project files that are used to test MicroBuild during development and ensure its correctly handling them.
 
-## Code Structure
+## Execution Flow
+The flow of control in the application is relatively simple. When the program starts, the main function creates an instance of the App class (declared in App.h) and passes in the command line arguments. 
+
+The App class is responsible for creating an instance of the CommandLineParser class and passing it a list of commands that can be run, each command is derived from the Command class and each is declared in a separate header file in App\Commands\. 
+
+Each command declares what arguments they expect on the command line, the command line parser then uses this to validate the input. If the input is valid the Invoke method of the command is executed. The command then takes responsibility for performing whatever task it needs to do.
+
+The main command of interest is the generate command, which builds project files from the configuration files passed to it. Its responsible for parsing and validating the workspace configuration file passed to it, and each project file it in turns references. Once it validates the configuration it asks the App class for the IdeType derived class that implements support for the target ide it is generating project files for, and then passes over control to the IdeType class by calling the Generate method. Each IdeType class is stored in a sub-directory in the App\Ides directory.
+
+The other commands, that act on configuration files, act similarly, although rather than calling the Generate methods they call other methods - Clean/Build/etc.
+
+Any files that are created by the generation process and written and read from using the DatabaseFile class, this keeps a persistent log of which files were created as a result of running MicroBuild, and thus what will need cleaning up when the Clean command is called. Do not use fopen/etc calls to access the file system.
