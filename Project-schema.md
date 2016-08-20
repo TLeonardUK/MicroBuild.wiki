@@ -200,6 +200,7 @@ Language this project is written in. Determines compiler to use.<br/><br/>
 <table>
 <tr><td><b>Valid Options</b></td></tr>
 <tr><td>Cpp</td></tr>
+<tr><td>CSharp</td></tr>
 </table>
 </td></tr>
 </table>
