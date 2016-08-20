@@ -10,15 +10,10 @@ MicroBuild builds are available in 32 bit and 64 bit flavors for Windows, MacOS 
 ## Supported Platforms
 The following are the platforms, languages and IDE's that are currently supported, and the ones that we aim to support in the future. Project files can be generated on any supported host platforms, but may or may not be capable of being built on them.
 
-| Target IDE             | Languages     | Platforms                    | Status          |
-| ---------------------- | ------------- | ---------------------------- | --------------- |
-| Visual Studio 2015     | C++, C        | x86, x64                     | Working         |
-| Visual Studio 2015     | C++/CX, C#    | x86, x64, ARM, AnyCPU, WinRT | Working         |
-| Visual Studio 2015     | C++, C        | PS4, XboxOne, WiiU, 3DS      | In Progress     |
-| Visual Studio 2015     | C++, C, C#    | Android, iOS                 | In Progress     |
-| Make                   | C++, C, C#    | x86, x64                     | Working         |
-| Make                   | C++, C, C#    | Android, iOS                 | In Progress     |
-| XCode                  | C++, C, C#    | x86, x64                     | In Progress     |
-| XCode                  | C++, C, C#    | Android, iOS                 | In Progress     |
+| Target IDE             | Languages           | Platforms                    | Status          |
+| ---------------------- | ------------------- | ---------------------------- | --------------- |
+| Visual Studio 2015     | C++, C, C++/CX, C#  | x86, x64, ARM, AnyCPU, WinRT | Working         |
+| Make                   | C++, C, C#          | x86, x64                     | Working         |
+| XCode                  | C++, C, ObjC        | x86, x64                     | Working         |
 
 
