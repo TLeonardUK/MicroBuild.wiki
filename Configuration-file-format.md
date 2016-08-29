@@ -115,13 +115,13 @@ else if (Target.Configuration==Shipping)
 
 The expressions used as the condition support the following operators. All expressions must resolve to a boolean value.
 
-| Precedence    | Operators          |
-| ------------- | ------------------ | 
-| 0             | && ||              |
-| 1             | < <= > >= == !=    |
-| 2             | !                  |
-| 3             | ()                 |
-| 4             | Literals           |
+| Precedence    | Operators            |
+| ------------- | -------------------- | 
+| 0             | && ||                |
+| 1             | < <= > >= == != ~=   |
+| 2             | !                    |
+| 3             | ()                   |
+| 4             | Literals             |
 
 This means you can easily do complex expressions such as:
 
@@ -134,6 +134,27 @@ if (!(Target.Configuration==Debug || Target.Configuration==Release) && Target.Pl
 ```
 
 There are various pre-defined keys that you can use to test against the current configuration/platform/etc, these are defined in the various schemas (check [[Configuration file overview]] for details).
+
+## Match Operator (~=)
+We also include a special operator for commonly used string matching, it allows you to test a string value against a pattern which contains various wildcards. If the pattern contains no wildcards, this is the same as a straight == comparison.
+
+You can use this to do things such as having per-platform libraries and only building them if we are targeting the correct platform, eg:
+
+```ini
+[Build]
+if (Project.Name~="*-Windows" && Host.Platform!=Windows)
+{
+	ShouldBuild=False
+}
+else if (Project.Name~="*-MacOS" && Host.Platform!=MacOS)
+{
+	ShouldBuild=False
+}
+else if (Project.Name~="*-Linux" && Host.Platform!=Linux)
+{
+	ShouldBuild=False
+}
+```
 
 ## Token Replacement
 It is also possible to insert the value of other keys into the value of a key you are defining. This is known as token replacement. This is done using the following syntax:
